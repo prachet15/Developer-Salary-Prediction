@@ -1,0 +1,56 @@
+,All countries (%),US only (%)
+DB: BigQuery,12.2,11.2
+AI: Internal AI tools built by my company,10.0,9.7
+DB: Snowflake,8.8,5.6
+DB: Dynamodb,8.5,9.7
+AI: AI agents or automated workflows,8.4,10.9
+Lang: Ruby,7.6,-0.7
+DB: Clickhouse,7.0,8.3
+DB: DuckDB,6.4,6.6
+Lang: Swift,5.7,1.4
+Lang: Groovy,5.3,9.0
+"DB: Other, please specify",5.2,1.2
+DB: Databricks SQL,4.8,0.0
+Lang: C++,4.5,2.3
+DB: Redis,4.2,5.0
+AI: AI coding assistants or coding agents,3.9,5.0
+DB: Elasticsearch,3.5,3.0
+Lang: Rust,3.4,0.9
+Lang: Go,3.2,0.4
+DB: PostgreSQL,2.6,0.0
+Lang: Bash/Shell (all shells),2.5,-0.1
+Lang: TypeScript,2.4,7.1
+DB: Supabase,2.3,1.1
+Lang: Nix,1.8,-4.1
+DB: Valkey,1.6,6.4
+DB: Cosmos DB,1.4,4.3
+Lang: Assembly,1.4,9.1
+Lang: C#,1.2,-2.8
+DB: InfluxDB,1.0,7.4
+Lang: C,0.5,1.1
+Lang: Python,0.0,-0.6
+DB: Cloud Firestore,0.0,-2.5
+Lang: Kotlin,-0.0,8.0
+Lang: VBA,-0.3,-1.6
+DB: H2,-0.5,-3.9
+Lang: SQL,-0.5,0.0
+DB: SQLite,-0.7,-2.2
+Lang: HTML/CSS,-0.9,0.0
+AI: General-purpose AI chat tools,-1.2,-1.2
+DB: Oracle,-1.4,-6.0
+Lang: Lua,-1.5,-0.8
+Lang: Perl,-1.7,-5.7
+DB: MongoDB,-2.4,-3.7
+DB: MariaDB,-2.5,-3.6
+Lang: GDScript,-3.7,0.0
+Lang: R,-4.2,-2.5
+DB: MySQL,-4.3,3.1
+DB: Microsoft SQL Server,-4.3,-7.4
+Lang: Java,-4.7,-3.9
+Lang: JavaScript,-4.8,-7.0
+Lang: PowerShell,-5.2,-8.2
+"Lang: Other, please specify",-5.9,-4.2
+Lang: Dart,-6.5,-13.0
+AI: I don’t use AI tools,-6.7,-7.3
+Lang: Visual Basic (.Net),-8.2,-9.8
+Lang: PHP,-8.3,-16.1

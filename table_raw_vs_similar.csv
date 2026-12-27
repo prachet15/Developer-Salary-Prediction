@@ -1,0 +1,56 @@
+Skill,Users,Raw gap (%),Similar developers (%)
+DB: Snowflake,358,54.8,10.0
+AI: Internal AI tools built by my company,1989,42.9,10.1
+Lang: Ruby,432,42.9,9.0
+DB: Databricks SQL,322,40.2,6.1
+DB: BigQuery,470,36.5,12.2
+DB: Dynamodb,675,32.3,8.8
+AI: AI agents or automated workflows,2646,32.0,9.1
+Lang: Swift,381,28.0,7.4
+DB: Clickhouse,246,26.0,10.3
+DB: DuckDB,388,24.3,6.3
+DB: Valkey,342,22.1,3.4
+AI: AI coding assistants or coding agents,6474,21.5,3.6
+"DB: Other, please specify",320,20.3,6.0
+Lang: Go,1220,19.2,4.0
+Lang: Perl,217,18.4,-2.1
+Lang: Bash/Shell (all shells),3886,16.0,2.6
+DB: Cosmos DB,323,13.7,-0.1
+Lang: Groovy,307,12.5,4.5
+AI: General-purpose AI chat tools,5780,11.0,-1.0
+Lang: Rust,1207,11.0,2.8
+DB: Elasticsearch,1090,10.9,3.4
+Lang: Python,4178,10.5,-0.0
+DB: Redis,1949,10.2,3.5
+Lang: Nix,256,8.8,4.6
+Lang: TypeScript,3456,8.2,2.6
+DB: InfluxDB,234,7.9,0.8
+Lang: C++,1473,7.0,4.6
+Lang: C#,2117,6.0,0.2
+Lang: PowerShell,1962,5.9,-3.8
+DB: PostgreSQL,3856,5.7,2.0
+DB: Microsoft SQL Server,1985,4.3,-3.8
+Lang: SQL,4517,3.0,-0.9
+Lang: C,1205,2.9,-0.2
+DB: SQLite,2500,1.8,-0.8
+Lang: Lua,559,1.0,-0.9
+Lang: Assembly,338,0.9,-0.6
+"Lang: Other, please specify",359,0.9,-4.7
+Lang: JavaScript,4490,0.8,-4.6
+Lang: R,280,0.3,-6.1
+DB: Supabase,381,-0.0,3.4
+Lang: HTML/CSS,4133,-0.5,-1.7
+Lang: Kotlin,765,-0.6,-0.2
+Lang: VBA,262,-1.5,-1.1
+DB: Cloud Firestore,251,-3.7,1.1
+Lang: Java,1906,-4.4,-3.5
+DB: Oracle,631,-4.4,-1.8
+AI: I don’t use AI tools,1084,-5.4,-6.7
+Lang: Visual Basic (.Net),235,-8.5,-7.1
+DB: MongoDB,1102,-8.6,-3.5
+Lang: GDScript,214,-9.5,-5.3
+DB: H2,304,-10.4,-1.8
+DB: MySQL,1993,-10.9,-4.3
+DB: MariaDB,1163,-12.8,-3.8
+Lang: PHP,1076,-19.6,-7.2
+Lang: Dart,263,-23.6,-5.4
